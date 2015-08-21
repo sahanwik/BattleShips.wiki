@@ -1,5 +1,5 @@
 *  Team and Title Details
-fffgf
+   ##  Team Title
 * Overview of the gameplay
 This
 * Game screens and flow
