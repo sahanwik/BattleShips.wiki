@@ -20,10 +20,10 @@ Levels
 The game has eight levels with five battles each. So, the player must win 40 battles to clear the game. After winning a battle, a password will be provided. New weapons are added each level.
 * **Assets**
 
-* Story
-* Characters
-* Environment/Levels
-* Gameplay
-* Art Description
-* User interface and controls
+<br />1. Story
+<br />2.Characters
+<br />3.Environment/Levels
+<br />4.Gameplay
+<br />5.Art Description
+<br />6.User interface and controls
     
