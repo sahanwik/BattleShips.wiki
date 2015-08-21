@@ -9,7 +9,7 @@ Sahan Wickramanayaka<br />
 Battleship (also Battleships or Sea Battle[1]) is a guessing game for two players. It is known worldwide as a pencil and paper game which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
 
 **Game screens and flow**
-
+[[]]
 **User interface**
 The Battleships game can involve two or more players. Each player is able to see two grids.
 The two grids are the player's own grid and the opponent's grid. However the opponent's battleships remain hidden from the player.
