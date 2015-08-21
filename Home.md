@@ -1,7 +1,7 @@
 *  Team and Title Details
 
-gddsj
 * Overview of the gameplay
+This
 * Game screens and flow
 * User interface
 * Gameplay
