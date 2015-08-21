@@ -8,6 +8,17 @@ Battleship (also Battleships or Sea Battle[1]) is a guessing game for two player
 * **Game screens and flow**
 
 * **User interface**
+The Battleships game can involve two or more players. Each player is able to see two grids.
+The two grids are the player's own grid and the opponent's grid. However the opponent's battleships remain hidden from the player.
+The main interactions of the player involve firing at the coordinates of the opposing player. This will either result in a hit or a miss.
+If the firing is successful then the grid should display the successful coordinates in a distinctive color/ graphic.
+The players own battleships should be displayed on the grid according to the different sizes of the ships. (see gameplay)
+The user is able to position all of these battleships as desired before the game begins.
+Once the game starts the users will not be able to reposition these battleships.
+The successful hits adds points to the players score. - Each player's score could be displayed on screen.
+The user can indicate the number of shots fired.
+The number of points for each battleship differs based on it's size.
+The ships that are sunk should be displayed in another graphic on both players grids.
 
 * **Gameplay**
 
