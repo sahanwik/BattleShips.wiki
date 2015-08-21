@@ -19,4 +19,11 @@ All the weapons (except from the one which shoots one square) can be only used o
 Levels
 The game has eight levels with five battles each. So, the player must win 40 battles to clear the game. After winning a battle, a password will be provided. New weapons are added each level.
 * **Assets**
+
+* Story
+* Characters
+* Environment/Levels
+* Gameplay
+* Art Description
+* User interface and controls
     
