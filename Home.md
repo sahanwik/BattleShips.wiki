@@ -1,13 +1,16 @@
-* **Team and Title Details**
-    * Team Title : Battle Ship<br />
-    * Team members :<br /> 
+**Team and Title Details**
+
+ * Team Title : Battle Ship<br />
+ * Team members :<br /> 
 Sahan Wickramanayaka<br />
  Kushani Gunawardhana
-* **Overview of the gameplay**
-Battleship (also Battleships or Sea Battle[1]) is a guessing game for two players. It is known worldwide as a pencil and paper game which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
-* **Game screens and flow**
 
-* **User interface**
+**Overview of the gameplay**
+Battleship (also Battleships or Sea Battle[1]) is a guessing game for two players. It is known worldwide as a pencil and paper game which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
+
+**Game screens and flow**
+
+**User interface**
 The Battleships game can involve two or more players. Each player is able to see two grids.
 The two grids are the player's own grid and the opponent's grid. However the opponent's battleships remain hidden from the player.
 The main interactions of the player involve firing at the coordinates of the opposing player. This will either result in a hit or a miss.
@@ -20,7 +23,7 @@ The user can indicate the number of shots fired.
 The number of points for each battleship differs based on it's size.
 The ships that are sunk should be displayed in another graphic on both players grids.
 
-* **Gameplay**
+**Gameplay**
 
 Cannons are the most notable weapons of combatant ships. The user can attack an enemy vessel by aiming the sight and pushing the button.
 Torpedoes are another type of ammunition. They are explosive and powerful. However, they are slower than the cannons.
@@ -29,7 +32,8 @@ Missiles are the most powerful among the weapons. Though a ship could only have 
 All the weapons (except from the one which shoots one square) can be only used one time.
 Levels
 The game has eight levels with five battles each. So, the player must win 40 battles to clear the game. After winning a battle, a password will be provided. New weapons are added each level.
-* **Assets**
+
+**Assets**
 
 <br />1. Story
 <br />2.Characters
